@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#64748b"/></marker></defs>
+<rect width="1200" height="760" rx="22" fill="#f8fafc"/>
+<text x="600" y="38" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="26" font-weight="700" fill="#172b45">PEP  /  PROPOSED ENHANCED PIPELINE</text>
+<text x="600" y="64" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="400" fill="#475569">Geometry correction  •  Illumination normalization  •  Contrast enhancement</text>
+<rect x="432" y="82" width="336" height="46" rx="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="600.0" y="111.12" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="550" fill="#172b45">Original woodblock image</text>
+<rect x="32" y="154" width="530" height="229" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="297" y="182" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="700" fill="#1d4ed8">01  /  GLOBAL DESKEW</text>
+<rect x="50" y="202" width="240" height="40" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="170.0" y="227.78" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="550" fill="#172b45">Grayscale + threshold</text>
+<rect x="305" y="202" width="239" height="40" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="424.5" y="227.78" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="550" fill="#172b45">Closing + opening</text>
+<path d="M290 222 L305 222" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<path d="M424 242 L424 256" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="305" y="260" width="239" height="40" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="424.5" y="285.78" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="550" fill="#172b45">Largest component</text>
+<path d="M305 280 L290 280" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="50" y="260" width="240" height="40" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="170.0" y="285.78" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="550" fill="#172b45">External contour</text>
+<path d="M170 300 L170 314" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="50" y="318" width="240" height="40" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="170.0" y="343.78" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="550" fill="#172b45">MinAreaRect</text>
+<path d="M290 338 L305 338" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="305" y="318" width="239" height="40" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="424.5" y="343.78" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="550" fill="#172b45">Affine rotate + expand</text>
+<rect x="638" y="154" width="530" height="229" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="903" y="182" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="700" fill="#1d4ed8">02  /  CROP</text>
+<rect x="656" y="202" width="494" height="39" rx="8" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="903.0" y="227.28" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="550" fill="#172b45">Downscale + feature extraction</text>
+<path d="M903 241 V248 H735 M903 248 H1071" stroke="#64748b" stroke-width="1.6" fill="none"/>
+<path d="M735 248 L735 257" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<path d="M903 248 L903 257" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<path d="M1071 248 L1071 257" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="656" y="257" width="158" height="36" rx="8" fill="#fff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="735.0" y="280.44" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="550" fill="#172b45">Texture</text>
+<rect x="824" y="257" width="158" height="36" rx="8" fill="#fff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="903.0" y="280.44" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="550" fill="#172b45">Color</text>
+<rect x="992" y="257" width="158" height="36" rx="8" fill="#fff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="1071.0" y="280.44" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="16" font-weight="550" fill="#172b45">Dark</text>
+<path d="M735 293 V306 H903" stroke="#64748b" stroke-width="1.6" fill="none"/>
+<path d="M903 293 V306 H903" stroke="#64748b" stroke-width="1.6" fill="none"/>
+<path d="M1071 293 V306 H903" stroke="#64748b" stroke-width="1.6" fill="none"/>
+<path d="M903 306 L903 314" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="656" y="318" width="494" height="40" rx="8" fill="#fff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="903.0" y="343.1" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="550" fill="#172b45">Select + edge refine + crop at original resolution</text>
+<path d="M562 270 L638 270" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<path d="M600 128 V140 H297 V154" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<path d="M903 383 V395 H600 V408" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="32" y="412" width="1136" height="237" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="600" y="441" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="700" fill="#172b45">03  /  MAIN PREPROCESSING</text>
+<rect x="49" y="456" width="530" height="146" rx="12" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="314" y="482" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#047857">GP  /  ILLUMINATION NORMALIZATION</text>
+<rect x="63" y="495" width="242" height="38" rx="8" fill="#fff" stroke="#a7f3d0" stroke-width="1.5"/>
+<text x="184.0" y="519.1" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="550" fill="#172b45">Grayscale + median blur</text>
+<path d="M305 514 L321 514" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="321" y="495" width="244" height="38" rx="8" fill="#fff" stroke="#a7f3d0" stroke-width="1.5"/>
+<text x="443.0" y="519.1" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="550" fill="#172b45">Gaussian background</text>
+<path d="M443 533 L443 547" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="321" y="551" width="244" height="38" rx="8" fill="#fff" stroke="#a7f3d0" stroke-width="1.5"/>
+<text x="443.0" y="574.76" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="550" fill="#172b45">Illumination normalization</text>
+<path d="M321 570 L305 570" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="63" y="551" width="242" height="38" rx="8" fill="#fff" stroke="#a7f3d0" stroke-width="1.5"/>
+<text x="184.0" y="575.1" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="550" fill="#172b45">Percentile stretching</text>
+<rect x="622" y="456" width="529" height="146" rx="12" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="886" y="482" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#92400e">CDE  /  CONTRAST AND DETAIL</text>
+<rect x="636" y="495" width="154" height="38" rx="8" fill="#fff" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="713.0" y="519.1" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="550" fill="#172b45">CLAHE</text>
+<path d="M790 514 L803 514" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="807" y="495" width="154" height="38" rx="8" fill="#fff" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="884.0" y="519.1" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="550" fill="#172b45">Unsharp mask</text>
+<path d="M961 514 L974 514" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="978" y="495" width="159" height="38" rx="8" fill="#fff" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="1057.5" y="519.1" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="550" fill="#172b45">White top-hat</text>
+<path d="M1057 533 L1057 547" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="904" y="551" width="233" height="38" rx="8" fill="#fff" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="1020.5" y="575.1" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="550" fill="#172b45">Percentile stretching</text>
+<path d="M904 570 L886 570" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="636" y="551" width="246" height="38" rx="8" fill="#fff" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="759.0" y="575.1" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="15" font-weight="550" fill="#172b45">Intensity inversion</text>
+<path d="M579 530 L622 530" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<path d="M886 602 V608 H600 V615" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<rect x="420" y="618" width="360" height="24" rx="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="600.0" y="634.76" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="550" fill="#172b45">Horizontal flip</text>
+<rect x="45" y="671" width="510" height="58" rx="8" fill="#ede9fe" stroke="#a78bfa" stroke-width="1.5"/>
+<text x="300.0" y="706.8" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="20" font-weight="550" fill="#172b45">Preprocessed image</text>
+<rect x="645" y="671" width="510" height="58" rx="8" fill="#172b45" stroke="#172b45" stroke-width="1.5"/>
+<text x="900.0" y="706.46" text-anchor="middle" font-family="DejaVu Sans,Arial,sans-serif" font-size="19" font-weight="550" fill="#ffffff">Text Detection (downstream)</text>
+<path d="M555 700 L645 700" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+<path d="M600 649 V659 H300 V671" stroke="#64748b" stroke-width="2.2" fill="none" marker-end="url(#arrow)"/>
+</svg>
